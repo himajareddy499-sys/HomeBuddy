@@ -1,0 +1,109 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomeBuddy | Home Services</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <h2 class="logo">HomeBuddy<span>.</span></h2>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#services" class="nav-btn">Book Now</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h4>WELCOME TO HOMEBUDDY</h4>
+
+        <h1>Your Home,<br />Our Responsibility!</h1>
+
+        <p>
+          Find trusted professionals for all your home needs. Book reliable home
+          services easily and comfortably.
+        </p>
+
+        <a href="#services" class="main-btn">Explore Services</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <p class="subtitle">WHAT WE OFFER</p>
+      <h2>Our Home Services</h2>
+
+      <p class="description">Everything your home needs, all in one place.</p>
+
+      <div class="service-container">
+        <div class="service-card">
+          <div class="icon">🧹</div>
+          <h3>Home Cleaning</h3>
+          <p>Professional cleaning for a fresh and healthy home.</p>
+          <a href="#contact">Book Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🔧</div>
+          <h3>Plumbing</h3>
+          <p>Reliable plumbing services for your everyday needs.</p>
+          <a href="#contact">Book Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">⚡</div>
+          <h3>Electrician</h3>
+          <p>Professional electrical repairs and installations.</p>
+          <a href="#contact">Book Now →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🎨</div>
+          <h3>Painting</h3>
+          <p>Give your home a beautiful and colourful new look.</p>
+          <a href="#contact">Book Now →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about-content">
+        <p class="subtitle">ABOUT US</p>
+        <h2>Making Your Home Life Easier</h2>
+
+        <p>
+          HomeBuddy connects you with trusted home service professionals. We
+          make finding help for your home simple, convenient and reliable.
+        </p>
+
+        <a href="#contact" class="main-btn">Contact Us</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2>Need Help With Your Home?</h2>
+      <p>Let HomeBuddy take care of your home service needs.</p>
+      <a href="mailto:hello@homebuddy.com" class="main-btn">Get In Touch</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <h2>HomeBuddy.</h2>
+      <p>© 2026 HomeBuddy. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
